@@ -1,0 +1,32 @@
+<%- include('../partials/head') %>
+<%- include('../partials/navbar') %>
+
+<div class="card">
+  <h1>Contact Sunrise Cafe</h1>
+  <p>We love hearing from our customers! Whether you have questions, feedback, or just want to say hi, drop us a message and we’ll get back to you as soon as possible.</p>
+
+  <div class="contact-info">
+    <h2>Our Info</h2>
+    <p><strong>Address:</strong> 123 Sunrise Blvd, Coffee City, CA 90210</p>
+    <p><strong>Email:</strong> hello@synrisecafe.com</p>
+    <p><strong>Phone:</strong> (555) 123-4567</p>
+    <p><strong>Hours:</strong> Mon-Fri: 7am - 7pm | Sat-Sun: 8am - 5pm</p>
+  </div>
+
+  <div class="contact-form">
+    <h2>Send Us a Message</h2>
+    <form action="#" method="POST">
+      <label for="name">Your Name</label>
+      <input type="text" id="name" name="name" placeholder="John Doe" required>
+
+      <label for="email">Your Email</label>
+      <input type="email" id="email" name="email" placeholder="john@example.com" required>
+
+      <label for="message">Message</label>
+      <textarea id="message" name="message" placeholder="Write your message here..." rows="5" required></textarea>
+
+      <button type="submit">Send Message</button>
+    </form>
+  </div>
+</div>
+<%- include('../partials/foot') %>

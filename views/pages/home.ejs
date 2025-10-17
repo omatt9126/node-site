@@ -1,0 +1,51 @@
+<%- include('../partials/head') %>
+<%- include('../partials/navbar') %>
+
+<section class="hero">
+  <div class="container">
+    <h1>Welcome to <%= site.brandName || "Sunrise Café" %></h1>
+    <p><%= site.tagline || "Where every morning starts brighter." %></p>
+
+    <div style="width:100%; height:100%; background:#ffffff; border-radius:12px; margin:1rem 0; display:flex; align-items:center; justify-content:center;">
+      <img src="../images/bg-image.jpg" alt="Cafe Image" style="width:100%; height:100%; background:#f4f4f4; border-radius:12px; margin:1rem 0; display:flex; align-items:center; justify-content:center;"/>
+    </div>
+    <a class="btn" href="/services">View Our Menu</a>
+  </div>
+</section>
+
+<div class="container">
+  <div class="card">
+    <h2>Freshly Brewed & Locally Loved</h2>
+    <p>
+      At Sunrise Café, we believe mornings should be warm, welcoming, and full of
+      flavor. From our handcrafted coffees to our baked-in-house pastries, every
+      detail is made with care. Join us to savor the difference.
+    </p>
+
+    <div style="width:100%; height:200px; background:#f9f9f9; border-radius:12px; margin-top:1rem; display:flex; align-items:center; justify-content:center;">
+      <<p style="color:#888;">[Image placeholder — interior / food display]</p>>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Why Choose Sunrise Café?</h2>
+    <ul>
+      <li>Locally roasted coffee beans</li>
+      <li>Friendly, community-focused atmosphere</li>
+      <li>Fresh, seasonal ingredients</li>
+      <li>Free Wi-Fi and cozy seating</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h2>Explore More</h2>
+    <p>Get to know our story, discover our latest posts, or connect with us directly.</p>
+    <nav>
+      <a class="btn" href="/about">About Us</a>
+      <a class="btn" href="/blog">Blog</a>
+      <a class="btn" href="/contact">Contact</a>
+    </nav>
+  </div>
+</div>
+
+<%- include('../partials/foot') %>

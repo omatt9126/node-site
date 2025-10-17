@@ -1,0 +1,31 @@
+<%- include('../partials/head') %>
+<%- include('../partials/navbar') %>
+
+<div class="card">
+  <h1>Blog</h1>
+  <p>Welcome to the <%= site.brandName || "Sunrise Café" %> blog — your place for stories, brewing tips, and a peek behind the counter.</p>
+
+  <article class="card">
+    <h2>Brewing the Perfect Morning</h2>
+    <p>
+      Every cup of coffee tells a story. In this post, we share our favorite brewing techniques and 
+      how we select beans that capture the warmth of a sunrise. Whether you’re a barista-in-training 
+      or just love a good cup at home, these tips will help you start your day right.
+    </p>
+  </article>
+
+  <article class="card">
+    <h2>From Beans to Bakery</h2>
+    <p>
+      What makes a perfect pairing for coffee? Our pastry team spends hours crafting baked goods that 
+      complement our roasts — flaky croissants, hearty muffins, and treats made fresh every morning. 
+      Here’s how we keep everything tasting homemade and heartfelt.
+    </p>
+  </article>
+
+  <div style="width:100%; height:200px; background:#f9f9f9; border-radius:12px; margin-top:1rem; display:flex; align-items:center; justify-content:center;">
+    <p style="color:#888;">[Optional image or featured post section]</p>
+  </div>
+</div>
+
+<%- include('../partials/foot') %>

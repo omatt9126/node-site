@@ -1,0 +1,22 @@
+<%- include('../partials/head') %>
+<%- include('../partials/navbar') %>
+
+<div class="card">
+  <h1>About <%= site.brandName || "Sunrise Café" %></h1>
+  <p>
+    <%= site.brandName || "Sunrise Café" %> began as a small neighborhood coffee shop with one simple idea —
+    that every morning deserves a warm welcome. Founded by <%= site.ownerInitials || "A.M." %>,
+    we’ve grown into a local favorite where community, comfort, and quality come together.
+  </p>
+  <p>
+    Our mission is to serve more than great coffee — we serve moments of connection.
+    Whether you're starting your day, catching up with friends, or finding a quiet corner to work,
+    Sunrise Café is here to make every visit feel like home.
+  </p>
+
+  <div style="width:100%; height:250px; background:#f4f4f4; border-radius:12px; margin-top:1rem; display:flex; align-items:center; justify-content:center;">
+    <p style="color:#888;">[About page image placeholder]</p>
+  </div>
+</div>
+
+<%- include('../partials/foot') %>
