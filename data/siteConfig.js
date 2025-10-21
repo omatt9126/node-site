@@ -1,7 +1,7 @@
 module.exports = {
   brandName: "Sunrise Café",
   tagline: "You're Daily Escape",
-  ownerInitials: "XX",
+  ownerInitials: "OM",
   themeHue: 81,
   address: "123 Any St, City, ST",
   email: "info@example.com",

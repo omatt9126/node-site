@@ -1,11 +1,16 @@
 <header class="site-header">
-  <div class="container">
+  <div class="container nav-container">
     <div class="brand">
       <a href="/" style="color:#fff; text-decoration:none;">
         <%= site.brandName || "Sunrise Café" %>
       </a>
     </div>
-    <nav>
+
+    <button class="nav-toggle" aria-label="Toggle menu">
+      ☰
+    </button>
+
+    <nav class="nav-links">
       <a href="/" class="<%= page === 'home' ? 'active' : '' %>">Home</a>
       <a href="/about" class="<%= page === 'about' ? 'active' : '' %>">About</a>
       <a href="/blog" class="<%= page === 'blog' ? 'active' : '' %>">Blog</a>
